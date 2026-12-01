@@ -1,3 +1,4 @@
 /public/
 /test/
 .DS_Store
+.trigger
